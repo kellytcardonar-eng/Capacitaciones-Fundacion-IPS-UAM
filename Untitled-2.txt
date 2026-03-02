@@ -1,0 +1,6 @@
+/set mode deep_think
+/think on
+/think off
+/set mode fast_think
+/think on
+/think off
